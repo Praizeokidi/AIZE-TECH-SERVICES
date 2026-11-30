@@ -1,0 +1,7 @@
+{
+  "name": "aize-tech-services-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AIZE-TECH SERVICES website with a Resend-powered contact form on Vercel.",
+  "engines": { "node": ">=18" }
+}
